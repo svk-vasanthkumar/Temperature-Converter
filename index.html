@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Temperature Converter</h2>
+
+    <input type="number" id="temp" placeholder="Enter Temperature">
+
+    <select id="type">
+        <option value="c">Celsius to Fahrenheit</option>
+        <option value="f">Fahrenheit to Celsius</option>
+    </select>
+
+    <button onclick="convert()">Convert</button>
+
+    <h3 id="result"></h3>
+
+    <div class="formula">
+        <h4>Formula</h4>
+
+        <p>Celsius → Fahrenheit = (°C × 9/5) + 32</p>
+        <p>Fahrenheit → Celsius = (°F - 32) × 5/9</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>Developed by
+        <a href="https://www.linkedin.com/in/svk-vasanthkumar/" target="_blank">SVK</a>
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
